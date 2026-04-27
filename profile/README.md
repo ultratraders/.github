@@ -1,0 +1,1 @@
+<img alt="Ultratrader Cover" src="assets/cover.jpg" />
